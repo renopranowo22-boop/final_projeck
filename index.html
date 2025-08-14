@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>BPTI UHAMKA AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chatbox">
+        <div class="toggle-darkmode" onclick="toggleDarkMode()">🌓 Mode Gelap/Terang</div>
+        <div class="header">
+            <img src="{{ url_for('static', filename='bpti.jpg') }}" alt="Logo BPTI" class="logo-bpti">
+            <h2>BPTI UHAMKA AI</h2>
+        </div>
+        <div class="chatlog" id="chatlog"></div>
+        <div id="loading" class="loading">⏳ Memproses...</div>
+        <div class="input-area">
+            <input type="text" id="message" placeholder="Tulis pesan kamu di sini..." onkeydown="checkEnter(event)">
+            <select id="mode">
+                <option value="dialo">DialoGPT</option>
+                <option value="gemini">Gemini SDK</option>
+                <option value="gemini_rest">Gemini REST API</option>
+            </select>
+            <button onclick="send()">Kirim</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

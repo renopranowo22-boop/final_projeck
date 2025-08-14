@@ -1,0 +1,123 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.4s;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.chatbox {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 10px #ccc;
+    transition: background 0.4s;
+}
+
+.dark-mode .chatbox {
+    background: #1e1e1e;
+    box-shadow: 0 0 10px #444;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo-bpti {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 2px solid #ccc;
+}
+
+.dark-mode .logo-bpti {
+    border: 2px solid #555;
+}
+
+.chatlog {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin: 5px 0;
+    max-width: 80%;
+    word-wrap: break-word;
+    clear: both;
+}
+
+.message.user {
+    background: #cce5ff;
+    align-self: flex-end;
+    float: right;
+    text-align: right;
+    color: #000;
+}
+
+.message.bot {
+    background: #eee;
+    float: left;
+    color: #000;
+}
+
+.dark-mode .message.user {
+    background: #0d6efd;
+    color: white;
+}
+
+.dark-mode .message.bot {
+    background: #333;
+    color: white;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.input-area select, .input-area button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.toggle-darkmode {
+    text-align: right;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.loading {
+    display: none;
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #999;
+}
+
+.dark-mode .loading {
+    color: #ccc;
+}
