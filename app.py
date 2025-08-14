@@ -7,7 +7,7 @@ import json
 import mysql.connector
 
 # === Konfigurasi API Gemini ===
-API_KEY = "AIzaSyDeVuN_YX1J3EdiV2dvjbCOLoPYyn7M95Y"  # ***Saran: pindahkan ke env var, jangan commit ke repo***
+API_KEY = ""  # ***Saran: pindahkan ke env var, jangan commit ke repo***
 genai.configure(api_key=API_KEY)
 try:
     gemini_model = genai.GenerativeModel("gemini-1.5-flash")
@@ -313,3 +313,4 @@ def ask_rest():
 # === Jalankan Aplikasi ===
 if __name__ == '__main__':
     app.run(debug=True)
+
